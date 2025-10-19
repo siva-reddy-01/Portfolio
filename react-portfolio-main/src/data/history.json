@@ -1,0 +1,19 @@
+[
+  {
+    "role": "SAP EWM Consultant",
+    "organisation": "Prime S4 Technologies",
+    "startDate": "Jan 2025",
+    "endDate": "Present",
+    "experiences": ["Working in 18 Repligen Plants.", "10 Plants in EWM and 8 Plants in IM."],
+    "imageSrc": "history/primes4.png"
+  },
+  {
+    "role": "Java Full Stack Developer",
+    "organisation": "CDK Global",
+    "startDate": "Jun, 2022",
+    "endDate": "Aug, 2023",
+    "experiences": ["Worked on enterprise automotive solutions.", "Designed and optimized dealer management system modules."],
+    "imageSrc": "history/cdk.png"
+  }
+
+]

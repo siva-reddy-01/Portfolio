@@ -1,0 +1,30 @@
+[
+  {
+    "title": "SAP",
+    "imageSrc": "skills/css.png"
+  },
+  {
+    "title": "Spring Boot",
+    "imageSrc": "skills/html.png"
+  },
+  {
+    "title": "React",
+    "imageSrc": "skills/react.png"
+  },
+  {
+    "title": "AWS",
+    "imageSrc": "skills/node.png"
+  },
+  {
+    "title": "Microservices",
+    "imageSrc": "skills/graphql.png"
+  },
+  {
+    "title": "PostgreSQL",
+    "imageSrc": "skills/mongodb.png"
+  },
+  {
+    "title": "AI",
+    "imageSrc": "skills/figma.png"
+  }
+]

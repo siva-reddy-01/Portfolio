@@ -1,0 +1,12 @@
+{
+  "name": "react-portfolio-root-wrapper",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ./react-portfolio-main run dev",
+    "build": "npm --prefix ./react-portfolio-main run build",
+    "preview": "npm --prefix ./react-portfolio-main run preview"
+  },
+  "dependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
